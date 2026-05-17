@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1e293b;
+    background-color: #f6f7fb;
+    overflow: hidden;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+    background-clip: content-box;
+    border: 2px solid transparent;
+  }
+  ::selection {
+    background: rgba(99, 102, 241, 0.2);
+    color: #1e293b;
+  }
+}
+
+@layer components {
+  .panel-card {
+    background-color: #ffffff;
+    border: 1px solid #e4e7ee;
+    border-radius: 16px;
+  }
+  .soft-divider {
+    border-color: #e4e7ee;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    border: 1px solid #e4e7ee;
+    background: #ffffff;
+    color: #475569;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-app-radial {
+    background:
+      radial-gradient(1200px circle at 12% -10%, rgba(99, 102, 241, 0.10), transparent 40%),
+      radial-gradient(900px circle at 92% 110%, rgba(245, 158, 11, 0.08), transparent 40%),
+      #f6f7fb;
+  }
+}

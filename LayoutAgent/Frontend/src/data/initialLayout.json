@@ -1,0 +1,287 @@
+{
+  "rootNodes": ["artboard_1778485662755_3"],
+  "nodes": {
+    "artboard_1778485662755_3": {
+      "id": "artboard_1778485662755_3",
+      "name": "Hero Ad 1:1",
+      "type": "artboard",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "data": {
+        "preset": "instagram_post_1080",
+        "backgroundColor": "#1c2541"
+      },
+      "style": { "visual": {} },
+      "parentId": null,
+      "children": [
+        "node_background_1",
+        "node_product_2",
+        "node_badge_circle_3",
+        "node_badge_text_4",
+        "node_headline_5",
+        "node_subheadline_6",
+        "node_offer_7",
+        "node_social_proof_8",
+        "node_star_9",
+        "node_star_10"
+      ]
+    },
+    "node_background_1": {
+      "id": "node_background_1",
+      "name": "Background.png",
+      "type": "image",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "data": {
+        "sourceUrl": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1080&q=80",
+        "fit": "cover"
+      },
+      "style": {
+        "visual": {
+          "fill": { "type": "solid", "value": "#1c2541" }
+        }
+      },
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_product_2": {
+      "id": "node_product_2",
+      "name": "Product.png",
+      "type": "image",
+      "x": 200,
+      "y": 380,
+      "width": 680,
+      "height": 560,
+      "nx": 0.1852,
+      "ny": 0.3519,
+      "nw": 0.6296,
+      "nh": 0.5185,
+      "data": {
+        "sourceUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80",
+        "fit": "contain"
+      },
+      "style": {
+        "visual": {
+          "borderRadius": 12
+        }
+      },
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_badge_circle_3": {
+      "id": "node_badge_circle_3",
+      "name": "Badge Circle",
+      "type": "shape",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 180,
+      "nx": 0.7593,
+      "ny": 0.0741,
+      "nw": 0.1667,
+      "nh": 0.1667,
+      "data": {
+        "shapeType": "circle"
+      },
+      "style": {
+        "visual": {
+          "fill": { "type": "solid", "value": "#f4cf1b" },
+          "stroke": { "type": "none", "value": "#000000" },
+          "strokeWidth": 0
+        }
+      },
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_badge_text_4": {
+      "id": "node_badge_text_4",
+      "name": "Discount Text",
+      "type": "text",
+      "x": 820,
+      "y": 130,
+      "width": 180,
+      "height": 80,
+      "nx": 0.7593,
+      "ny": 0.1204,
+      "nw": 0.1667,
+      "nh": 0.0741,
+      "data": {
+        "content": "20% OFF"
+      },
+      "style": {
+        "visual": {
+          "color": { "type": "solid", "value": "#1a2a7a" },
+          "fontSize": 38,
+          "fontWeight": 800,
+          "fontFamily": "Syne",
+          "fontStyle": "normal"
+        }
+      },
+      "fontSizeRatio": 0.0352,
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_headline_5": {
+      "id": "node_headline_5",
+      "name": "Headline",
+      "type": "text",
+      "x": 70,
+      "y": 130,
+      "width": 700,
+      "height": 130,
+      "nx": 0.0648,
+      "ny": 0.1204,
+      "nw": 0.6481,
+      "nh": 0.1204,
+      "data": {
+        "content": "Luxury"
+      },
+      "style": {
+        "visual": {
+          "color": { "type": "solid", "value": "#ffffff" },
+          "fontSize": 128,
+          "fontWeight": 700,
+          "fontFamily": "Syne",
+          "fontStyle": "italic"
+        }
+      },
+      "fontSizeRatio": 0.1185,
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_subheadline_6": {
+      "id": "node_subheadline_6",
+      "name": "Subheadline",
+      "type": "text",
+      "x": 70,
+      "y": 270,
+      "width": 700,
+      "height": 60,
+      "nx": 0.0648,
+      "ny": 0.25,
+      "nw": 0.6481,
+      "nh": 0.0556,
+      "data": {
+        "content": "Comfort that defines"
+      },
+      "style": {
+        "visual": {
+          "color": { "type": "solid", "value": "#e2e8f0" },
+          "fontSize": 36,
+          "fontWeight": 400,
+          "fontFamily": "DM Sans",
+          "fontStyle": "normal"
+        }
+      },
+      "fontSizeRatio": 0.0333,
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_offer_7": {
+      "id": "node_offer_7",
+      "name": "Offer Text",
+      "type": "text",
+      "x": 70,
+      "y": 950,
+      "width": 500,
+      "height": 40,
+      "nx": 0.0648,
+      "ny": 0.8796,
+      "nw": 0.463,
+      "nh": 0.037,
+      "data": {
+        "content": "Limited time offer"
+      },
+      "style": {
+        "visual": {
+          "color": { "type": "solid", "value": "#f4cf1b" },
+          "fontSize": 24,
+          "fontWeight": 600,
+          "fontFamily": "DM Sans",
+          "fontStyle": "normal"
+        }
+      },
+      "fontSizeRatio": 0.0222,
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_social_proof_8": {
+      "id": "node_social_proof_8",
+      "name": "Social Proof",
+      "type": "text",
+      "x": 70,
+      "y": 1010,
+      "width": 600,
+      "height": 36,
+      "nx": 0.0648,
+      "ny": 0.9352,
+      "nw": 0.5556,
+      "nh": 0.0333,
+      "data": {
+        "content": "Over 8,000 happy homes"
+      },
+      "style": {
+        "visual": {
+          "color": { "type": "solid", "value": "#cbd5e1" },
+          "fontSize": 22,
+          "fontWeight": 500,
+          "fontFamily": "DM Sans",
+          "fontStyle": "normal"
+        }
+      },
+      "fontSizeRatio": 0.0204,
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_star_9": {
+      "id": "node_star_9",
+      "name": "Vector (1).png",
+      "type": "shape",
+      "x": 690,
+      "y": 1010,
+      "width": 32,
+      "height": 32,
+      "nx": 0.6389,
+      "ny": 0.9352,
+      "nw": 0.0296,
+      "nh": 0.0296,
+      "data": {
+        "shapeType": "rect"
+      },
+      "style": {
+        "visual": {
+          "fill": { "type": "solid", "value": "#f4cf1b" },
+          "borderRadius": 4
+        }
+      },
+      "parentId": "artboard_1778485662755_3"
+    },
+    "node_star_10": {
+      "id": "node_star_10",
+      "name": "Vector (2).png",
+      "type": "shape",
+      "x": 730,
+      "y": 1010,
+      "width": 32,
+      "height": 32,
+      "nx": 0.6759,
+      "ny": 0.9352,
+      "nw": 0.0296,
+      "nh": 0.0296,
+      "data": {
+        "shapeType": "rect"
+      },
+      "style": {
+        "visual": {
+          "fill": { "type": "solid", "value": "#f4cf1b" },
+          "borderRadius": 4
+        }
+      },
+      "parentId": "artboard_1778485662755_3"
+    }
+  }
+}
